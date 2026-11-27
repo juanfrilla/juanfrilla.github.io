@@ -22,12 +22,4 @@ Download my <a href="https://juanfrilla.streamlit.app">resume</a> and don't forg
         <i class="fa-brands fa-github"></i>
     </a>
 
-    <a href="https://www.linkedin.com/in/jfmozaga/" aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin"></i>
-    </a>
-
-    <a href="https://www.youtube.com/@jfmozaga" aria-label="YouTube">
-        <i class="fa-brands fa-youtube"></i>
-    </a>
-
 </div>
